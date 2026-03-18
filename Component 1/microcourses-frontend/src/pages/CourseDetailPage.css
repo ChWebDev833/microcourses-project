@@ -1,0 +1,148 @@
+.course-detail-page {
+  background-color: white;
+  padding: 2rem 1rem;
+}
+
+.back-link {
+  color: darkblue;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.course-header {
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+  background-color: white;
+  border-radius: 5px;
+}
+
+.course-detail-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.course-header-content {
+  padding: 2rem;
+}
+
+.course-detail-title {
+  color: darkblue;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.course-meta {
+  display: flex;
+  gap: 1.5rem;
+  color: gray;
+}
+
+.course-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.course-main {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 5px;
+}
+
+.course-section {
+  margin-bottom: 2rem;
+}
+
+.course-section h2 {
+  color: darkblue;
+  margin-bottom: 1rem;
+}
+
+.course-detail-description {
+  color: dimgray;
+  line-height: 1.6;
+}
+
+.modules-list {
+  list-style: none;
+  padding: 0;
+}
+
+.module-item {
+  background-color: whitesmoke;
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+  display: flex;
+  gap: 1rem;
+}
+
+.module-number {
+  background-color: darkblue;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.enrollment-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.enrollment-card h3 {
+  color: darkblue;
+  margin-bottom: 1rem;
+}
+
+.enrollment-text {
+  color: gray;
+  margin-bottom: 1.5rem;
+}
+
+.enroll-btn {
+  background-color: green;
+  color: white;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+}
+
+
+.feature-item {
+  color: gray;
+  padding: 0.5rem 0;
+}
+
+@media (max-width: 768px) {
+  .course-body {
+    grid-template-columns: 1fr;
+  }
+  
+  .course-detail-image {
+    height: 250px;
+  }
+  
+  .course-detail-title {
+    font-size: 1.5rem;
+  }
+  
+  .course-meta {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

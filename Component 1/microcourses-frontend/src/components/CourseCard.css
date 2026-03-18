@@ -1,0 +1,65 @@
+.course-card {
+  background-color: white;
+  border-radius: 5px; 
+  border: 1px solid black;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column; 
+  height: 100%;
+}
+
+.course-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.course-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.course-title {
+  color: darkblue;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.course-description {
+  color: dimgray;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  flex-grow: 1; 
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.course-info {
+  margin-bottom: 1rem;
+}
+
+.course-duration {
+  color: gray;
+  font-size: 0.9rem;
+}
+
+.view-details-btn {
+  background-color: darkblue;
+  color: white;
+  padding: 0.75rem;
+  border-radius: 5px;
+  text-decoration: none;
+  text-align: center;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .course-title {
+    font-size: 1.1rem;
+  }
+}
