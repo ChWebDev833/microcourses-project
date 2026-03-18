@@ -1,4 +1,4 @@
-This project is creats a web application allowing users to browse and view online courses. 
+This project is creates a web application allowing users to browse and view online courses. 
 Users can explore course catalogues, view detailed course information including modules and instructors and see updates when courses are added to the database.
 
 Video link: https://drive.google.com/file/d/1ia4eOAIT4wXNfhYlG_rp28Nq9Z4En4bw/view?usp=sharing
