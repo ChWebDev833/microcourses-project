@@ -1,7 +1,26 @@
 This project is creates a web application allowing users to browse and view online courses. 
-Users can explore course catalogues, view detailed course information including modules and instructors and see updates when courses are added to the database.
+Users can explore course catalogues, view detailed course information including modules and instructors and see updates when courses are added to the database. 
 
-Video link: https://drive.google.com/file/d/1ia4eOAIT4wXNfhYlG_rp28Nq9Z4En4bw/view?usp=sharing
+Video link: https://drive.google.com/file/d/1ia4eOAIT4wXNfhYlG_rp28Nq9Z4En4bw/view?usp=sharing 
+
+Components 
+
+Component 1: 
+Files for user interface with responsive design, course listing page, and detailed course view. Built with Vite React Router, and CSS Grid/Flexbox for mobile first layout. 
+Main files included: App.jsx, HomePage.jsx, CourseDetailPage.jsx, Navbar.jsx, CourseCard.jsx and associated CSS files. 
+
+Component 2:  
+Files for node.js and express rest API with mongodb atlas integration. Includes course data model, three API endpoints (GET all courses, GET by ID and POST new course) and database connection handling. 
+Main files included: server.js, models/Course.js, routes/courses.js, .env configuration and package.json. 
+
+Component 3:  
+Files for integration between frontend and backend through API calls. It includes the two main pages that retrieve course data from the backend and displays it actively. 
+Main files included: HomePage.jsx and CourseDetailPage.jsx 
+
+Component:4 
+Files for reports covering caching implementation strategies, load balancing with Nginx and high availability conceptual resolutions for both the backend application and mongodb database. 
+Main files included: Advanced Functionality Report.pdf and Code Overview.pdf.
+
 
 Setup Instructions
 
