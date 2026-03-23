@@ -1,7 +1,11 @@
 This project is creates a web application allowing users to browse and view online courses. 
-Users can explore course catalogues, view detailed course information including modules and instructors and see updates when courses are added to the database. 
+Users can explore course catalogues, view detailed course information including modules and instructors and see updates when courses are added to the database.  
 
-Video link: https://drive.google.com/file/d/1ia4eOAIT4wXNfhYlG_rp28Nq9Z4En4bw/view?usp=sharing 
+You should be able to click on both links 
+
+1. Video link (1) Full demonstartion (Before I moved files into respective components): https://drive.google.com/file/d/1ia4eOAIT4wXNfhYlG_rp28Nq9Z4En4bw/view?usp=sharing 
+
+2. Video Link (2) Short video running application on VS code after putting files in components https://drive.google.com/file/d/1sjJum5g9adzxOhrrJMxzGrNjB9Ixr8SU/view?usp=sharing
 
 Components 
 
@@ -38,23 +42,27 @@ Add your MongoDB Atlas connection string: Which should look like this: MONGODB_U
 
 Start the backend server: Run npm start
 
-Then you should see: Server is running on port 5001 MongoDB connected successfully.
+Then you should see: Server is running on port 5001 MongoDB connected successfully.  
 
-Frontend Setup Navigate to frontend folder: Run: cd microcourses-frontend
+!!!!!!Running the Application (! I used VS Code so these are the steps that i used)
 
-Install dependencies: Run: npm install
+Important: Both servers must be running simultaneously.
 
-Start the development server: Run: npm run dev
+1. Backend (Terminal 1):
+    Open Compnent 2 Integrated Terminal 
+    In Terminal: 
+    Run: cd microcourses-backend
+    Then Run: npm start
 
-Frontend should run on http://localhost:5173
+2. Frontend (Terminal 2):
+    Open Compnent 1 Integrated Terminal 
+    In Terminal:
+    Run: cd microcourses-frontend
+    Then Run: npm run dev
 
-Running the Application
+3. Access the application:
+   Open browser to http://localhost:5173
 
-Start backend server (Terminal 1): Run: cd microcourses-backend npm start
-
-Start frontend server (Terminal 2): Run: cd microcourses-frontend npm run dev
-
-Open browser: Go to http://localhost:5173
 
 (Note: Make sure both servers must be running simultaneously for the application to work)
 
@@ -79,4 +87,3 @@ Json file:
     "Building Your First Project"
   ]
 }
-
