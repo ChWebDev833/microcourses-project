@@ -5,7 +5,7 @@ You should be able to click on both links
 
 1. Video link (1) Full demonstartion (Before I moved files into respective components): https://drive.google.com/file/d/1ia4eOAIT4wXNfhYlG_rp28Nq9Z4En4bw/view?usp=sharing 
 
-2. Video Link (2) Short video running application on VS code after putting files in components https://drive.google.com/file/d/1sjJum5g9adzxOhrrJMxzGrNjB9Ixr8SU/view?usp=sharing
+2. Video Link (2) Short video running application on VS code after putting files in components: https://drive.google.com/file/d/1LfxdBEyjfXA-W48WxspBqEHemUe3UwBD/view?usp=sharing 
 
 Components 
 
@@ -87,3 +87,5 @@ Json file:
     "Building Your First Project"
   ]
 }
+
+
